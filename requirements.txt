@@ -1,0 +1,4 @@
+pefile==2024.8.26
+PySide6-Essentials==6.12.1
+uefi_firmware==1.17
+pyinstaller==6.22.3

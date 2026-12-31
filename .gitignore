@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+build/
+dist/
+tools/
+vm/*.qcow2
+downloads/
+funde/
+*.iso
+*.qcow2
+*.dmp
+*.db

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Holy.sys">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14181d"/><stop offset="1" stop-color="#1d2a40"/></linearGradient></defs>
+<rect width="1200" height="300" rx="16" fill="url(#g)"/>
+<g transform="translate(90 70)" fill="none" stroke="#8ab4f8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<rect x="28" y="28" width="104" height="104" rx="12"/><path d="M52 0v28M80 0v28M108 0v28M52 132v28M80 132v28M108 132v28M0 52h28M0 80h28M0 108h28M132 52h28M132 80h28M132 108h28"/><path d="M58 82l16 16 30-34"/></g>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif"><text x="310" y="150" font-size="84" font-weight="600" fill="#f1f3f4">Holy.sys</text>
+<text x="314" y="200" font-size="27" fill="#aeb8c4">Find vulnerable Windows drivers. Prove it in a disposable VM.</text></g></svg>
